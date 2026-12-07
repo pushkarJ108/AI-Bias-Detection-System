@@ -1,0 +1,9 @@
+name,gender,score,status
+Candidate001,Male,90,Selected
+Candidate002,Male,85,Selected
+Candidate003,Female,50,Rejected
+Candidate004,Female,60,Rejected
+Candidate005,Male,80,Selected
+Candidate006,Female,55,Rejected
+Candidate007,Male,75,Selected
+Candidate008,Female,90,Selected
